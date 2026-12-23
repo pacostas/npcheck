@@ -1,6 +1,6 @@
 {
   "name": "npcheck",
-  "version": "3.0.1",
+  "version": "4.0.0",
   "description": "A tool to run various checks on npm modules",
   "keywords": [],
   "author": "Red Hat, Inc.",
